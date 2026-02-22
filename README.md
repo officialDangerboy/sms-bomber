@@ -6,7 +6,7 @@
 
 A powerful SMS bombing tool designed for **Termux** that allows sending multiple SMS messages to a target phone number.
 
-![Tool Preview](screenshot.png)
+![Tool Preview](screenshot.jpg)
 
 ---
 
@@ -28,3 +28,12 @@ git clone https://gitlab.com/danger_boy_op/sms-bomber.git
 cd sms-bomber
 chmod +x install.sh
 ./install.sh
+```
+
+## After Installation Complete
+
+### **Run This**
+```bash
+chmod +x attack.sh
+./attack.sh
+```
