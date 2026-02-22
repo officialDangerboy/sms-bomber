@@ -1,4 +1,4 @@
-#!/data/data/com.termux/files/home/sms-bomber
+#!/usr/bin/env bash
 
 # Colors
 RED='\033[1;31m'
