@@ -1,4 +1,4 @@
-#!/data/data/com.termux/files/home/sms-bomber
+#!/data/data/com.termux/files/usr/bin/bash
 
 set -e
 
