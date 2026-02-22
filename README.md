@@ -14,17 +14,6 @@ A powerful SMS bombing tool designed for Termux that allows sending multiple SMS
 
 ## 📌 Features
 
-✔ One-command installation process
-✔ High-speed SMS delivery system
-✔ Works on Android via Termux (no root required)
-✔ Customizable message count and delay settings
-✔ Lightweight with minimal resource usage
-✔ Simple and intuitive interface
-
----
-
-## 📌 Features
-
 ✅ **Easy Installation** - One-command setup
 ✅ **Fast SMS Delivery** - Optimized for speed
 ✅ **Termux Compatible** - Works on Android without root
@@ -118,13 +107,6 @@ This project is licensed under the MIT License. See the LICENSE file for details
 - Consider using a VPN for additional privacy
 - Do not use this tool for illegal activities
 - Keep your Termux environment updated
-
----
-
-## 📊 Project Statistics
-
-![GitLab Stars](https://img.shields.io/gitlab/stars/danger_boy_op%2Fsms-bomber?style=social)
-![GitLab Forks](https://img.shields.io/gitlab/forks/danger_boy_op%2Fsms-bomber?style=social)
 
 ---
 
