@@ -7,10 +7,9 @@ pkg update -y
 pkg upgrade -y
 
 echo "[*] Installing required packages..."
-pkg install -y python clang libffi openssl libffi-dev openssl-dev
+pkg install -y python clang libffi openssl
 
-echo "[*] Ensuring pip is ready..."
-python -m ensurepip --upgrade
+echo "[*] Upgrading pip tooling..."
 python -m pip install --upgrade pip setuptools wheel
 
 echo "[*] Installing Python dependencies..."
