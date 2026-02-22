@@ -18,6 +18,7 @@ python -m pip install --no-cache-dir httpx
 echo "[*] Making project files executable..."
 [ -f bomer ] && chmod +x bomer
 [ -f attack.sh ] && chmod +x attack.sh
+[ -f attack.sh ] && sed -i 's/\r$//' attack.sh
 
 echo ""
 echo "[✓] Setup complete."
