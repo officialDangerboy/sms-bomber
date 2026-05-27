@@ -33,7 +33,7 @@ A powerful SMS bombing tool designed for Termux that allows sending multiple SMS
 ### **First-Time Setup**
 
 ```bash
-git clone https://gitlab.com/danger_boy_op/sms-bomber.git
+git clone https://github.com/officialDangerboy/sms-bomber.git
 cd sms-bomber
 chmod +x install.sh
 ./install.sh
